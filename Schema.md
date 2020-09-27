@@ -1,1 +1,0 @@
-[Schema](https://drawsql.app/solodolo/diagrams/soloproject-schema)
