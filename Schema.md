@@ -1,1 +1,1 @@
-![schema](https://drawsql.app/solodolo/diagrams/soloproject-schema/embed)
+[Schema](https://drawsql.app/solodolo/diagrams/soloproject-schema)
