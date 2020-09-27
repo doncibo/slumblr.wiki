@@ -11,3 +11,4 @@ Welcome to the slumblr wiki!
 
 [Backend Routes](https://github.com/doncibo/slumblr/wiki/Backend-Routes)
 
+[Frontend Routes](https://github.com/doncibo/slumblr/wiki/Frontend-Routes)
