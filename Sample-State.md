@@ -1,6 +1,6 @@
 ```
 {
-entities: {
+ entities: {
   users: {
    1: {
      id: 1,
@@ -120,6 +120,12 @@ entities: {
      follower_id: 3
     },
   },
-}
+ }
+ session: {
+   id: 1
+ },
+ errors: {
+   session: []
+ }
 }
 ```
